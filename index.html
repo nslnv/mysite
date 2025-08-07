@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Никита — автор студенческих работ: курсовые, дипломы, отчёты по ГОСТ</title>
+  <meta name="description" content="Курсовые, дипломные, отчёты по практике, рефераты и презентации — быстро, по ГОСТ и с сопровождением до защиты. Калькулятор цены и бриф онлайн.">
+  <meta property="og:title" content="Никита — автор студенческих работ">
+  <meta property="og:description" content="Курсовые, дипломы, отчёты по практике, рефераты. Быстро. По ГОСТ. С сопровождением.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/img/og-cover.svg">
+  <meta name="theme-color" content="#E31E24">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // Конфиг можно отредактировать здесь или в /data/config.json
+    window.APP_CONFIG = {
+      name: "Никита",
+      tagline: "Пишу студенческие работы под ключ. Быстро. По ГОСТ.",
+      specialties: ["Юриспруденция","Педагогика","Экономика","ИТ","Гуманитарные науки"],
+      contacts: {
+        telegram: "https://t.me/nikita_write",
+        whatsapp: "https://wa.me/79990000000",
+        email: "nikita@example.com"
+      },
+      stats: {
+        totalWorks: 2604,
+        onTimeRate: "92%",
+        ratingPoints: 31118,
+        reviewsCount: 1292,
+        verifiedSource: "StudWork",
+        verifiedAt: "07.08.2025",
+        profileUrl: "https://studwork.ru/info/564376"
+      },
+      pricing: {
+        base: {
+          "Реферат": 700,
+          "Контрольная": 1800,
+          "Курсовая": 6500,
+          "Отчёт по практике": 7500,
+          "Презентация": 1200,
+          "Статья": 3500,
+          "Диплом": 28000
+        },
+        pagePrice: 180,           // доплата за страницу (руб.)
+        urgency: {
+          "14+ дней": 0.9,
+          "7–14 дней": 1.0,
+          "3–6 дней": 1.2,
+          "1–2 дня": 1.5
+        },
+        complexity: {
+          "Обычная": 1.0,
+          "Повышенная": 1.25,
+          "Высокая": 1.5
+        }
+      },
+      guarantees: [
+        "Работа строго по ГОСТ и требованиям вуза",
+        "Антиплагиат от 60–80% в зависимости от вида работы",
+        "Сопровождение до зачёта/защиты",
+        "Конфиденциальность данных",
+        "Исправления по замечаниям преподавателя"
+      ]
+    };
+  </script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержимому</a>
+  <header class="header">
+    <div class="container">
+      <a class="logo" href="#top" aria-label="На главную">
+        <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 2h20v4H2zM2 10h20v4H2zM2 18h20v4H2z"/></svg>
+        <span>НИКИТА</span>
+      </a>
+      <nav class="nav" aria-label="Главная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#prices">Цены</a>
+        <a href="#cases">Кейсы</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#guarantees">Гарантии</a>
+        <a href="#brief" class="btn small">Оставить бриф</a>
+      </nav>
+      <button class="burger" aria-label="Меню" aria-expanded="false">≡</button>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="container grid-2">
+        <div>
+          <h1><span data-fill="accent">Никита.</span> Курсовые, дипломы, отчёты.</h1>
+          <p class="lead">Без воды. По методичке. В срок. <br>Калькулятор стоимости и бриф — ниже.</p>
+          <div class="hero-cta">
+            <a class="btn" href="#prices">Рассчитать цену</a>
+            <a class="btn ghost" id="cta-telegram" target="_blank" rel="noopener">Написать в Telegram</a>
+          </div>
+          <ul class="stats" id="stats">
+            <!-- наполняется из конфигурации -->
+          </ul>
+          <p class="note">Данные по результатам работы на бирже <a id="profileLink" target="_blank" rel="noopener">StudWork</a>.</p>
+        </div>
+        <div class="hero-badge">
+          <div class="badge-line">ГОСТ</div>
+          <div class="badge-line">АНТИПЛАГИАТ</div>
+          <div class="badge-line">СРОКИ</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="container">
+        <h2>Чем занимаюсь</h2>
+        <div class="cards">
+          <article class="card"><h3>Курсовая</h3><p>Структура по методичке, расчёты и приложения. Оформление по ГОСТ.</p></article>
+          <article class="card"><h3>Диплом</h3><p>Теория, аналитика, практическая часть, презентация и речь.</p></article>
+          <article class="card"><h3>Отчёт по практике</h3><p>Цели, задачи, дневник, характеристика, печатные формы.</p></article>
+          <article class="card"><h3>Реферат</h3><p>Подбор источников, корректные ссылки, список литературы.</p></article>
+          <article class="card"><h3>Презентация</h3><p>Слайды без лишнего текста, один тезис — один экран.</p></article>
+          <article class="card"><h3>Контрольная</h3><p>Подробные решения, аккуратное оформление, проверка формул.</p></article>
+        </div>
+        <p class="muted">Профили: юриспруденция, педагогика, экономика, ИТ, гуманитарные дисциплины.</p>
+      </div>
+    </section>
+
+    <section class="prices section" id="prices">
+      <div class="container">
+        <h2>Калькулятор стоимости</h2>
+        <form class="calc" id="calcForm" aria-describedby="calcHelp">
+          <div class="calc-row">
+            <label>Тип работы
+              <select name="type">
+                <option>Курсовая</option>
+                <option>Диплом</option>
+                <option>Отчёт по практике</option>
+                <option>Реферат</option>
+                <option>Контрольная</option>
+                <option>Презентация</option>
+                <option>Статья</option>
+              </select>
+            </label>
+            <label>Страницы
+              <input type="number" name="pages" min="0" step="1" value="25" inputmode="numeric">
+            </label>
+            <label>Срок
+              <select name="urgency">
+                <option>7–14 дней</option>
+                <option>14+ дней</option>
+                <option>3–6 дней</option>
+                <option>1–2 дня</option>
+              </select>
+            </label>
+            <label>Сложность
+              <select name="complexity">
+                <option>Обычная</option>
+                <option>Повышенная</option>
+                <option>Высокая</option>
+              </select>
+            </label>
+          </div>
+          <div class="calc-summary">
+            <output id="calcTotal" for="calcForm">—</output>
+            <button type="button" class="btn" id="calcOrder">Заказать по этой цене</button>
+          </div>
+          <p id="calcHelp" class="muted">Расчёт предварительный и не является офертой. Точная сумма после изучения ТЗ.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="process section" id="process">
+      <div class="container">
+        <h2>Как работаю</h2>
+        <ol class="steps">
+          <li><strong>Бриф.</strong> Тема, методичка, требования и сроки.</li>
+          <li><strong>Оценка.</strong> Смета и календарный план, предоплата от 30%.</li>
+          <li><strong>Работа.</strong> Черновики по частям, контроль качества и антиплагиат.</li>
+          <li><strong>Финиш.</strong> Финальная версия, презентация, сопровождение до защиты.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="cases section" id="cases">
+      <div class="container">
+        <h2>Кейсы</h2>
+        <div class="cases-grid">
+          <article class="case">
+            <h3>Диплом: управление персоналом в доу</h3>
+            <ul>
+              <li>Объём: 85 стр., 12 источников, 5 приложений</li>
+              <li>Особенности: анкета, статистика, оформление по ГОСТ Р 7.0.5–2008</li>
+              <li>Результат: оценка «отлично»</li>
+            </ul>
+          </article>
+          <article class="case">
+            <h3>Курсовая: риск-менеджмент в банке</h3>
+            <ul>
+              <li>Объём: 35 стр., графики и таблицы</li>
+              <li>Особенности: расчёт коэффициентов, диаграммы</li>
+              <li>Результат: защита без замечаний</li>
+            </ul>
+          </article>
+          <article class="case">
+            <h3>Отчёт по практике: юриспруденция</h3>
+            <ul>
+              <li>Объём: 40 стр., дневник и характеристика</li>
+              <li>Особенности: ссылки на нормативные акты, приложения</li>
+              <li>Результат: зачёт</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews section" id="reviews">
+      <div class="container">
+        <h2>Отзывы</h2>
+        <div class="reviews-list">
+          <blockquote>«Работу выполнил раньше срока и качественно. Обращусь снова».<cite>— А., 05.08</cite></blockquote>
+          <blockquote>«Качественно, без замечаний. Приятно сотрудничать».<cite>— В., 02.08</cite></blockquote>
+          <blockquote>«Спасибо большое!»<cite>— U., 07.08</cite></blockquote>
+        </div>
+        <p class="muted">Больше отзывов — в профиле на StudWork.</p>
+      </div>
+    </section>
+
+    <section class="guarantees section" id="guarantees">
+      <div class="container">
+        <h2>Гарантии</h2>
+        <ul class="guarantee-list" id="guaranteeList"></ul>
+      </div>
+    </section>
+
+    <section class="brief section" id="brief">
+      <div class="container">
+        <h2>Бриф</h2>
+        <form class="brief-form" id="briefForm">
+          <div class="grid-2">
+            <label>Дисциплина <input name="discipline" required placeholder="Напр.: Гражданское право"></label>
+            <label>Тип работы <input name="workType" required placeholder="Курсовая, диплом, отчёт…"></label>
+            <label>Тема <input name="topic" required placeholder="Точная тема из методички"></label>
+            <label>Объём (стр.) <input name="pages" type="number" min="1" step="1" value="25"></label>
+            <label>Срок сдачи <input name="deadline" type="date" required></label>
+            <label>Оригинальность (%) <input name="originality" type="number" min="0" max="100" step="1" value="70"></label>
+          </div>
+          <label>Требования и ссылки <textarea name="requirements" rows="4" placeholder="ГОСТ, примерные источники, пожелания"></textarea></label>
+          <label>Контакты <input name="contacts" placeholder="Ваш Telegram/телефон/email"></label>
+          <div class="brief-actions">
+            <button type="button" class="btn" id="briefSend">Отправить в Telegram</button>
+            <button type="button" class="btn ghost" id="briefCopy">Скопировать бриф</button>
+          </div>
+          <p class="muted">Файлы с методичкой можно прислать в мессенджере.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="contacts section" id="contacts">
+      <div class="container">
+        <h2>Контакты</h2>
+        <div class="contacts-grid">
+          <a id="contactTelegram" class="contact" target="_blank" rel="noopener">Telegram</a>
+          <a id="contactWhatsApp" class="contact" target="_blank" rel="noopener">WhatsApp</a>
+          <a id="contactEmail" class="contact">Email</a>
+        </div>
+        <p class="muted">Отвечаю быстро, обычно в течение 10–30 минут.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container foot">
+      <div>© <span id="year"></span> Никита. Подготовка учебных материалов.</div>
+      <div class="legal">
+        <a href="privacy.html">Политика конфиденциальности</a>
+        <a href="/offer.html">Договор-оферта</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/calc.js" defer></script>
+  <script src="assets/js/brief.js" defer></script>
+</body>
+</html>
